@@ -1,2 +1,2 @@
 # sumit
-this is my third repositary and this is real
+this is my third repo and this is real
